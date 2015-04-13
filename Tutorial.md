@@ -1,6 +1,6 @@
 ## Contents
 
- * [Loading Data Sets]((loading-data-sets)
+ * [Loading Data Sets](#loading-data-sets)
  * [Selecting Search Parameters](#selecting_search_parameters)
  * [General Search](#general-search)
  * [Search Results](#search-results)
