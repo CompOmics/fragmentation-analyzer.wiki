@@ -1,7 +1,7 @@
 ## Contents
 
  * [Loading Data Sets](#loading-data-sets)
- * [Selecting Search Parameters](#selecting_search_parameters)
+ * [Selecting Search Parameters](#selecting-search-parameters)
  * [General Search](#general-search)
  * [Search Results](#search-results)
  * [Individual Spectra](#individual-spectra)
